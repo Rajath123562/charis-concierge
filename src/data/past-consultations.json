@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "recipient": "Sarah",
+    "occasion": "Birthday",
+    "date": "2026-07-15",
+    "giftChosen": "Hermès Silk Scarf — Carré 90",
+    "budget": "$800",
+    "status": "Delivered"
+  },
+  {
+    "id": "2",
+    "recipient": "James",
+    "occasion": "Anniversary",
+    "date": "2026-06-20",
+    "giftChosen": "Montblanc Meisterstück Fountain Pen",
+    "budget": "$650",
+    "status": "Delivered"
+  },
+  {
+    "id": "3",
+    "recipient": "Mom",
+    "occasion": "Mother's Day",
+    "date": "2026-05-10",
+    "giftChosen": "Diptyque Baies Candle Collection",
+    "budget": "$350",
+    "status": "Delivered"
+  },
+  {
+    "id": "4",
+    "recipient": "David",
+    "occasion": "Promotion",
+    "date": "2026-07-28",
+    "giftChosen": "Dom Pérignon Vintage 2015",
+    "budget": "$450",
+    "status": "In Transit"
+  }
+]

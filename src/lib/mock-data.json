@@ -1,0 +1,6 @@
+[
+  { "id": "1", "name": "Bespoke Horology Tourbillon Watch", "price": 12500, "description": "A handcrafted mechanical timepiece.", "tags": ["husband", "father", "anniversary", "watch", "high-budget"] },
+  { "id": "2", "name": "Private Tuscan Vineyard Retreat", "price": 4500, "description": "A 3-night private stay in a historic Tuscan villa.", "tags": ["wife", "parents", "anniversary", "experience", "mid-budget"] },
+  { "id": "3", "name": "Custom Diamond Constellation Pendant", "price": 2800, "description": "A bespoke 18k gold necklace mapping the stars of a special date.", "tags": ["wife", "girlfriend", "birthday", "jewelry", "mid-budget"] },
+  { "id": "4", "name": "Artisan Crafted Leather Briefcase", "price": 950, "description": "Hand-stitched full-grain Italian leather briefcase.", "tags": ["husband", "brother", "friend", "graduation", "low-budget"] }
+]

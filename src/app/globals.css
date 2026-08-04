@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+/* ============================================
+   CHARIS — Luxury Design System
+   Wine/Burgundy + Gold theme
+   ============================================ */
+
+@theme {
+  /* Wine / Burgundy palette */
+  --color-wine-950: #1A0202;
+  --color-wine-900: #2D0505;
+  --color-wine-800: #4A0404;
+  --color-wine-700: #6B1010;
+  --color-wine-600: #8B1A1A;
+  --color-wine-500: #A52A2A;
+  --color-wine-400: #C44545;
+
+  /* Gold palette */
+  --color-gold-500: #B8860B;
+  --color-gold-400: #D4AF37;
+  --color-gold-300: #E8C84A;
+  --color-gold-200: #F0DCA0;
+  --color-gold-100: #FAF0D7;
+
+  /* Cream palette */
+  --color-cream-100: #FFF8F0;
+  --color-cream-200: #F5E6D3;
+  --color-cream-300: #E8D5C0;
+
+  /* Font families */
+  --font-playfair: "Playfair Display", serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-wine-700) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-wine-700);
+  border-radius: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: var(--color-wine-950);
+  color: var(--color-cream-100);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-gold-400);
+  color: var(--color-wine-950);
+}
+
+/* ============================================
+   GLASSMORPHISM UTILITIES
+   ============================================ */
+
+.glass {
+  background: rgba(74, 4, 4, 0.25);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(212, 175, 55, 0.08);
+}
+
+.glass-dark {
+  background: rgba(26, 2, 2, 0.6);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(212, 175, 55, 0.06);
+}
+
+.glass-gold {
+  background: rgba(212, 175, 55, 0.06);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+/* ============================================
+   GRADIENT UTILITIES
+   ============================================ */
+
+.gradient-wine {
+  background: linear-gradient(135deg, var(--color-wine-900) 0%, var(--color-wine-800) 50%, var(--color-wine-700) 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, var(--color-gold-500) 0%, var(--color-gold-400) 50%, var(--color-gold-300) 100%);
+}
+
+.gradient-gold-text {
+  background: linear-gradient(135deg, var(--color-gold-400) 0%, var(--color-gold-300) 50%, var(--color-gold-200) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ============================================
+   SHIMMER / ANIMATION UTILITIES
+   ============================================ */
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.shimmer-border {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.3),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float 8s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+.heading-luxury {
+  font-family: var(--font-playfair);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.text-muted {
+  color: var(--color-cream-200);
+}
+
+.label-luxury {
+  font-family: var(--font-inter);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold-400);
+}
