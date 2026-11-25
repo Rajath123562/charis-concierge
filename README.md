@@ -24,15 +24,27 @@ Hey there! Welcome to **CHARIS**—an AI-driven luxury gifting concierge built t
 
 Want to spin it up on your own machine? It's super simple:
 
-1. **Clone the repo:**
-   ```bash
-   git clone [https://github.com/Rajath123562/charis-concierge.git](https://github.com/Rajath123562/charis-concierge.git)
-   cd charis-concierge
-1.Install dependencies:
-npm install
-2.Set up your environment variables:
-Create a .env.local file in the root folder and drop in your Groq API key:
+1. Clone the repository.
 
-Code snippet: GROQ_API_KEY=your_groq_api_key_here
-3.Fire it up: npm run dev
-4.Open up http://localhost:3000 in your browser and enjoy!
+   ```bash
+   git clone https://github.com/Rajath123562/charis-concierge.git
+   cd charis-concierge
+   ```
+
+2. Install dependencies.
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env.local` file in the project root and add your Groq API key.
+
+   ```dotenv
+   GROQ_API_KEY=your_groq_api_key_here
+   ```
+
+4. Start the development server and open [localhost:3000](http://localhost:3000).
+
+   ```bash
+   npm run dev
+   ```
